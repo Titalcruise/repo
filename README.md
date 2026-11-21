@@ -1,3 +1,15 @@
+# Introduciendo titalcruise-battery-warning
+
+- Titalcruise Battery Warning es una aplicación diseñada para mostrar avisos personalizados cuando la batería de un equipo portátil alcanza determinados niveles de carga durante la descarga.
+
+---
+
+# Introduciendo titalcruise-runner
+
+- Titalcruise Runner es una terminal básica parecida al Ejecutar de Windows. Para abrirla se necesita la combinación de teclas Super (Windows) + R y escribir un direcotrio (se abre con Nautilis) o el nombre clave de una aplicación para ejecutarla.
+
+---
+
 # Cambios en titalcruise-graphics 1.1-2
 
 - Se eliminaron los scripts de mantenimiento que causaban errores durante la configuración del paquete.
