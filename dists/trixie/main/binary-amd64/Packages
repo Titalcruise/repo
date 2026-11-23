@@ -207,6 +207,21 @@ Description: Recursos gráficos de TitalcruiseOS
  Incluye el tema de iconos Hatter, el tema GruvTahoe-main
  y el tema transparente de GNOME Shell 4.8.
 
+Package: titalcruise-plymouth-theme
+Version: 1.0.0-3
+Architecture: all
+Depends: plymouth
+Maintainer: Titalcruise E.A <titalcruise@gmail.com>
+Priority: optional
+Section: graphics
+Filename: pool/main/t/titalcruise-plymouth-theme/titalcruise-plymouth-theme_1.0.0-3_all.deb
+Size: 669708
+SHA256: 91eb20888316c2270b312b26e4f43ea57b2d8a2f470f1f24aa0f3095f5fc0ae8
+SHA1: 3e48a0ec8ab0f2c2b37ac7d79aec0f8b3351af0b
+MD5sum: 6b99d1fd044ac26e5cab369d46448d1c
+Description: TitalcruiseOS Plymouth boot theme
+ Animated TitalcruiseOS boot splash theme for Plymouth.
+
 Package: titalcruise-runner
 Version: 0.2.0
 Architecture: all
