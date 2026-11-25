@@ -64,18 +64,18 @@ Description: ChatGPT by OpenAI
  ChatGPT is an AI assistant from OpenAI.
 
 Package: gnome-backgrounds
-Version: 50.0-3
+Version: 51.0.1-1
 Architecture: all
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 38776
+Installed-Size: 40377
 Multi-Arch: foreign
 Priority: optional
 Section: gnome
-Filename: pool/main/g/gnome-backgrounds/gnome-backgrounds_50.0-3_all.deb
-Size: 39042952
-SHA256: 637214c04622a9589deb01e754e75912702118738ff7dfb2747c1d283f2a8a92
-SHA1: 36cbccb471c3479ce22b1c927aedff41bf0d702d
-MD5sum: fdd5b22e2e634342046457143c850cb7
+Filename: pool/main/g/gnome-backgrounds/gnome-backgrounds_51.0.1-1_all.deb
+Size: 40605408
+SHA256: 9aaf278e9ccbf50767854c6ed886db99fb1d9da9d65fd5806f24441fe90fad54
+SHA1: 52b2f19b7f2df01b918d1e75f5aa4f6dc0dcce97
+MD5sum: 7b60eeb949d658896059c3f2d5ee2c42
 Description: Set of backgrounds packaged with the GNOME desktop
  This is a collection of desktop wallpapers created with GNOME users in
  mind.
