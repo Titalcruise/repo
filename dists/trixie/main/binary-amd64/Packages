@@ -125,6 +125,51 @@ Description: configuration applets for GNOME - data files
  This package contains data files (icons, pixmaps, locales files) needed by
  the configuration applets in the gnome-control-center package.
 
+Package: gnome-shell
+Version: 51.0-3+titalcruise1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 8057
+Depends: evolution-data-server-common, gir1.2-accountsservice-1.0, gir1.2-adw-1, gir1.2-atk-1.0, gir1.2-atspi-2.0, gir1.2-gcr-4 (>= 3.90.0), gir1.2-gdesktopenums-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gdm-1.0 (>= 47.0-4~), gir1.2-geoclue-2.0, gir1.2-glib-2.0 (>= 2.86.0), gir1.2-gly-2 (>= 2.0), gir1.2-gnomebg-4.0, gir1.2-gnomeqr-4.0, gir1.2-gnomebluetooth-3.0 (>= 42.3), gir1.2-gnomedesktop-4.0 (>= 40), gir1.2-graphene-1.0, gir1.2-gstreamer-1.0, gir1.2-gtk-4.0, gir1.2-gudev-1.0, gir1.2-gweather-4.0 (>= 4.1), gir1.2-freedesktop, gir1.2-ibus-1.0, gir1.2-mutter-51 (>= 51.0-2~), gir1.2-nm-1.0, gir1.2-nma4-1.0 (>= 1.10.4), gir1.2-pango-1.0, gir1.2-polkit-1.0, gir1.2-rsvg-2.0 (>= 2.46), gir1.2-soup-3.0, gir1.2-upowerglib-1.0, gjs (>= 1.90), gnome-control-center (>= 1:46), gnome-settings-daemon (>= 49), gnome-shell-common (= 51.0-3+titalcruise1), gsettings-desktop-schemas (>= 51), gstreamer1.0-pipewire (>= 0.3.49), libglib2.0-bin (>= 2.86.0), python3, tecla, dconf-gsettings-backend | gsettings-backend, libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libecal-2.0-3 (>= 3.45), libedataserver-1.2-27t64 (>= 3.45), libgcr-4-4 (>= 3.90.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libgirepository-2.0-0 (>= 2.86.0), libgjs0 (>= 1.90), libglib2.0-0t64 (>= 2.86.0), libgnome-autoar-0-0 (>= 0.1.1), libgnome-desktop-4-2t64 (>= 40), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.6), libmutter-51-0 (>= 51.0-2~), libnm0 (>= 1.4.0), libpango-1.0-0 (>= 1.37.5), libpipewire-0.3-0t64 (>= 0.3.49), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), librsvg2-2 (>= 2.52.5), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.0.3), libsystemd0, libx11-6, libxext6, libxfixes3
+Recommends: bolt, evolution-data-server (>= 3.45), gdm3, gnome-browser-connector, gnome-remote-desktop, gnome-menus, gnome-user-docs, ibus, iio-sensor-proxy, power-profiles-daemon, switcheroo-control, unzip
+Suggests: gir1.2-malcontent-0, gir1.2-telepathyglib-0.12, gir1.2-telepathylogger-0.2
+Breaks: gnome-session (<< 49~beta~), gnome-shell-extension-appindicator (<< 50), gnome-shell-extension-dash-to-panel (<< 55), gnome-shell-extension-dashtodock (<< 79), gnome-shell-extension-desktop-icons (<< 21.04), gnome-shell-extension-desktop-icons-ng (<< 46+really47.0.2-2), gnome-shell-extension-taskbar (<< 57.0-2.1~), gnome-shell-extension-top-icons-plus (<< 27-3~), gnome-shell-extension-workspaces-to-dock (<< 54~), gnome-shell-extensions (<< 40.0~)
+Provides: notification-daemon, polkit-1-auth-agent
+Homepage: https://gitlab.gnome.org/GNOME/gnome-shell
+Priority: optional
+Section: gnome
+Filename: pool/main/g/gnome-shell/gnome-shell_51.0-3+titalcruise1_amd64.deb
+Size: 946032
+SHA256: 6ffb8e18d41619b26a6de7b8f20b72cd3f06e2de8920d857cddc8fe8d14c1826
+SHA1: b5c663e35961330aa6067b947339bdb15a6bcc89
+MD5sum: 0008ee0edd976cab0f6f24bc6adaa23d
+Description: graphical shell for the GNOME desktop
+ The GNOME Shell provides core interface functions like switching
+ windows, launching applications or see your notifications. It takes
+ advantage of the capabilities of modern graphics hardware and
+ introduces innovative user interface concepts to provide a
+ delightful and easy to use experience. GNOME Shell is the defining
+ technology of the GNOME 3 user experience.
+
+Package: gnome-shell-common
+Source: gnome-shell
+Version: 51.0-3+titalcruise1
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 8075
+Depends: dconf-gsettings-backend | gsettings-backend
+Breaks: gnome-session-common (<< 50~alpha)
+Homepage: https://gitlab.gnome.org/GNOME/gnome-shell
+Priority: optional
+Section: gnome
+Filename: pool/main/g/gnome-shell/gnome-shell-common_51.0-3+titalcruise1_all.deb
+Size: 995812
+SHA256: 6a7c40e8de955843017ff49e46aa82a13b6cbf7fead1c31a894f41235e5ab39f
+SHA1: f7876403b1e43a1b00cd31f5fe7775ed662992a0
+MD5sum: 2e4105252731ce46739cf23d4db5f2ab
+Description: common files for the GNOME graphical shell
+ This package contains translations and data files for the GNOME shell.
+
 Package: titalcruise-backgrounds
 Version: 1.0-1
 Architecture: all
@@ -192,16 +237,16 @@ Description: TitalcruiseOS GNOME system-wide defaults
  GNOME Shell extensions and Dash to Panel configuration through dconf.
 
 Package: titalcruise-graphics
-Version: 1.1-4
+Version: 1.1-5
 Architecture: all
 Maintainer: Titalcruise E.A.
 Priority: optional
 Section: misc
-Filename: pool/main/t/titalcruise-graphics/titalcruise-graphics_1.1-4_all.deb
-Size: 46962536
-SHA256: 5f0de9a9ac9bed067c701a30ae5656e80001103200dcb521787227d74e06e8a8
-SHA1: c5312a57ddccddc3062e35dadfdfb6659499b65c
-MD5sum: c3f006626253305653f1865eea7bf746
+Filename: pool/main/t/titalcruise-graphics/titalcruise-graphics_1.1-5_all.deb
+Size: 46964912
+SHA256: a8e4089745bf774fcf15382e6d9e05ffd5ab17dd9632cc872c75bb470b2045c3
+SHA1: bf3a138fd77a6724744a32a80a626924905be4d8
+MD5sum: 80baca5e3cd39af5b3e7a7bb769f29e4
 Description: Recursos gráficos de TitalcruiseOS
  Recursos gráficos oficiales utilizados por TitalcruiseOS.
  Incluye el tema de iconos Hatter, el tema GruvTahoe-main
