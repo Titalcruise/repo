@@ -5,35 +5,35 @@ Origin: TitalcruiseOS
 Label: TitalcruiseOS 5.4.1
 Suite: stable
 Codename: trixie
-Date: Sat, 28 Nov 2026 00:41:05 UTC
+Date: Thu, 03 Dec 2026 23:27:20 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio oficial de TitalcruiseOS 5
 MD5Sum:
- c3c44e2d194aec6ab5ae7b9e9143d0db 18252 main/binary-amd64/Packages
- 1d9a2073334e3793a1f1924f7c5914e5 6529 main/binary-amd64/Packages.gz
+ fb0ea3cefd2d208bb17cf8461f3e61b7 18252 main/binary-amd64/Packages
+ 32826b475f78c996d582c81fda8d3720 6531 main/binary-amd64/Packages.gz
  57e9db900ea53dfd98631367ffdd2b91 153 main/binary-amd64/Release
 SHA1:
- 15b8fddaf0f33919fdf8491bd818d72f8533c3bf 18252 main/binary-amd64/Packages
- 04fc80f2b066acc6027a8bc083cddfa22805e87f 6529 main/binary-amd64/Packages.gz
+ 90d6dcc31505145b01c3c5e5edfc8ba1f455cf23 18252 main/binary-amd64/Packages
+ 6b17725c3e2e7ef1697d5a7ea34a1024cc644bb7 6531 main/binary-amd64/Packages.gz
  96435728a836dd70e0aa1d08d977172979d0b422 153 main/binary-amd64/Release
 SHA256:
- f6bdf569eb25e1fb786189aa5c5ad4a00a731914b2920bcacdf767a5bcead29d 18252 main/binary-amd64/Packages
- 08c5a1602db98a3cd02962c3df1eab9276ed34fae2ea90ca78d1b6cefd913dcc 6529 main/binary-amd64/Packages.gz
+ 50e12293e464e4dc833709025e8916a4304403e35b6e0111a6323875077b4a97 18252 main/binary-amd64/Packages
+ d2a8282ed1b5767e20f00bb764ee40790c8c00bf644147f84340507c76e3aa85 6531 main/binary-amd64/Packages.gz
  477fe63310af53865998bdbcbca39a623012f5a7235d6db1db4b885f61f09a8a 153 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1BYT6CBVQA2W55X0/gHMQTIY09sFAmsKIyIACgkQ/gHMQTIY
-09sHMhAAtyJg6fPbMEjM8VtpdWQy2GU5ClI2B1J65Qj/Drw3HMvSfrLwe3H3Lgfy
-NXS1+nPh1gTuCJVi4S+0nShHYOUenO7BOr+nnksHFbvemNq1JBpTGq+yoEgb0ka8
-pRwsANsd5cIaAVDhuSppKZFBjE6wPNxETj3bOMmyyKDFnV5skoVAFuAVUNiyIjky
-BOsJRSBo3enw+vOEuF4/bhQQziO8tn4vL71E18wq6q7bUDfGcfzRBliQqNwk1LFg
-hzE13tPsnwDYOET6Pry888ZPWxqlkWo9da3kptDwPBMsUbKAWNuWwmpmE+N+15eM
-+UbQoT5SXgPv9eY2c6FiHtOYemPHHST40YVDL4YeWJO0MJs7M2tPDt9s9L04X9Nj
-3+L94pXyH4ZBCO+D+J880xGk3L8Z9SzQdQTtRe2lYH1u6aRJqdZsykPZL5yWVurw
-Ts+uD+WiFfVUwvjaFCMhhuCJ8DAQtWs/SicfVCJzYCuLCi03nDqsjdEO376TbRud
-JqlxYFDkLQ2un6mQ1G+BxYVSGJ4O/Lq7b6mlEmt/1wX6xsVuWagrovp1X7dQRDsl
-T+PdKUFFz0BRAC0hk2cUMHWFpIRA5unc9hiMExnoIuIkdijH+mAHlD9oYbN0aErS
-3Ketpf0kpc/0rtM7xWN+YF7eGpAJgXQg89P6EWco5XUEiL7Cia4=
-=EJAg
+iQIzBAEBCgAdFiEE1BYT6CBVQA2W55X0/gHMQTIY09sFAmsR+t4ACgkQ/gHMQTIY
+09sgMg//QxhVsM4Dq1KE4sE894c9WsLbzPKsYAAHmTgAEhQQIB39IK4KJjR56uMD
+lJcf1jYjvEMbLg4QdWUVBV1GcSygzg0dstHY2GwchP6wDqWnnxf58j0QyiJ0Kx04
+Xs2bo4FxJ/4kUIgjVhvbf0zGV0CULH6HQq6KSpEDTq1zGUzq5xGhAhxSSGE9Azrc
+S/jXRSBAaXCbkJ7s7myERuxQQoVBd9JSqibubK4ym4fS6UVmeGuwP0d3rpyVxKIW
+Rs4RpyPT7y1/S3CxNHA0UCr/atqXmWrccmgYD8YvwypaBdQEGb0aEM9mf8C8lZ0X
+Uh3T6l61cBEyZy6uZQSwEhCHhHCXIXUV67KCDHMHorPSebXQHmWLKFGsBd2GxTmk
+ncm/t0q+KlSoTAgK7BrMVqPs/vkgjKXluPqkuLT7LfEgQ4dTFql1juki4WrYVkl7
+mZK8H7e7NcuUV84ur5LMyGmyuUyq+JDEESFoW+PnPCPT4V0/XpAwlJHnUH8y5Ms0
++WDUl7SItV+3OEiHrYephWsQRXJOoC4Vs1N0IzAQG7XUobFdpvinb7fjoaZ5+cvm
+iDvnmo3VX5TrWz5x/DDXhadm9FvUhxRAELYLwLgMh3Zzo1sTh+aqmVzL5m09v/b3
+Qm1IuXqxx8BGRR7zPSPFFAglL4ZHjqPVGsGIUWoj0p3mIbh2+Dk=
+=vhhN
 -----END PGP SIGNATURE-----

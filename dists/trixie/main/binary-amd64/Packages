@@ -220,17 +220,17 @@ Description: Configuraciones predeterminadas para TitalcruiseOS
  incluyendo el tema oscuro, color de acento y extensiones activas.
 
 Package: titalcruise-gnome-defaults
-Version: 1.0.3
+Version: 1.0.4
 Architecture: all
 Maintainer: Titalcruise E.A.
 Depends: dconf-gsettings-backend
 Priority: optional
 Section: gnome
-Filename: pool/main/t/titalcruise-gnome-defaults/titalcruise-gnome-defaults_1.0.3_all.deb
-Size: 1728
-SHA256: 3aa24fbe4ce1b3c56accb1f26bda690200a604b3ace7bc3f53e6ecd78574befd
-SHA1: af4f7e9883c2cffadd431751ec3170ac1592d133
-MD5sum: a4d4a7702879b480b2e1360a2fb19024
+Filename: pool/main/t/titalcruise-gnome-defaults/titalcruise-gnome-defaults_1.0.4_all.deb
+Size: 1740
+SHA256: c52e32900799fc4c0ec756367a5d27320f556c59150f071ef0fee286870400e1
+SHA1: 96245b5553373de1fb53b32dc848ea4f78e76cf6
+MD5sum: 14ddc4f955f5137d9d91d6792abffcb1
 Description: TitalcruiseOS GNOME system-wide defaults
  System-wide GNOME desktop defaults for TitalcruiseOS.
  This package provides the default theme, icons, wallpaper,
