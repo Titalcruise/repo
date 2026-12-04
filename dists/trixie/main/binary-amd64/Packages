@@ -171,16 +171,16 @@ Description: common files for the GNOME graphical shell
  This package contains translations and data files for the GNOME shell.
 
 Package: titalcruise-backgrounds
-Version: 1.0-1
+Version: 1.0-3
 Architecture: all
 Maintainer: Titalcruise E.A.
 Priority: optional
 Section: misc
-Filename: pool/main/t/titalcruise-backgrounds/titalcruise-backgrounds_1.0-1_all.deb
-Size: 2852040
-SHA256: 97f56c36f8fd70063edb73b34e602387107a8aa79fe041db86387238e9266833
-SHA1: 18098a7c95c103ae5f99999b36d59830b954c598
-MD5sum: df281304931b47e01122147451d4fd2d
+Filename: pool/main/t/titalcruise-backgrounds/titalcruise-backgrounds_1.0-3_all.deb
+Size: 2852312
+SHA256: 4f24834a024981548b6c6f98d30540e2f327178ab23f1e5da39f7b1f21e0c091
+SHA1: 36e8f20a416f64bfbf19f18cceb5f1c7bc7536a5
+MD5sum: 1600bb59f6cce4a8097659053b3be767
 Description: Fondos de pantalla de TitalcruiseOS
  Fondos de pantalla oficiales utilizados por TitalcruiseOS.
  Incluye los backgrounds principal y oscuro de TitalcruiseOS.
@@ -218,6 +218,25 @@ MD5sum: 22ba25c73976086c384c8a3200a47495
 Description: Configuraciones predeterminadas para TitalcruiseOS
  Este paquete aplica de forma global el esquema visual de la distribucion,
  incluyendo el tema oscuro, color de acento y extensiones activas.
+
+Package: titalcruise-fastfetch-theme-40
+Version: 1.1.0
+Architecture: all
+Depends: fastfetch
+Installed-Size: 16
+Maintainer: Titalcruise E.A <titalcruise@gmail.com>
+Priority: optional
+Section: utils
+Filename: pool/main/t/titalcruise-fastfetch-theme-40/titalcruise-fastfetch-theme-40_1.1.0_all.deb
+Size: 2128
+SHA256: a804ed076eea8964e2457b05aaf755134f30897f809cc1cd5d906203919671a4
+SHA1: 771ebcbc03c9ecef345627a73625a248760340be
+MD5sum: 2360105371575444b804e1701d548434
+Description: Tema de fastfetch con el logo de TitalcruiseOS (logo de 40 columnas)
+ Configuración de fastfetch con un logo personalizado de TitalcruiseOS.
+ Instala la configuración global en /etc/xdg/fastfetch, que se aplica a todo
+ usuario sin configuración propia. Incluye el comando
+ titalcruise-fastfetch-theme-apply para sustituir la configuración personal.
 
 Package: titalcruise-gnome-defaults
 Version: 1.0.4
