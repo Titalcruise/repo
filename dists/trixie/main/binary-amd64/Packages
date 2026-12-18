@@ -1,5 +1,5 @@
 Package: base-files
-Version: 14.6-1+titalcruise5
+Version: 14.6-1+titalcruise6
 Architecture: amd64
 Essential: yes
 Maintainer: Titalcruise E.A <titalcruise@gmail.com>
@@ -11,11 +11,11 @@ Provides: base, usr-is-merged
 Multi-Arch: foreign
 Priority: required
 Section: admin
-Filename: pool/main/b/base-files/base-files_14.6-1+titalcruise5_amd64.deb
-Size: 88184
-SHA256: 430457e5e3cfa869509819f846942fb3bfd5766588322431cd29253f71457013
-SHA1: 15d8eb3501db512b963d81eb8a34c28d788d0a34
-MD5sum: 5e0f3cea9531a17069962317f1bd88dd
+Filename: pool/main/b/base-files/base-files_14.6-1+titalcruise6_amd64.deb
+Size: 88168
+SHA256: 9a51839fbfc3a62dcbe9bc91d935811a7555ffc4ecdad689b9390a947c92c35d
+SHA1: 790a2ebba637e66a5d6586ac1fe0b7e498ab4b95
+MD5sum: 95bd178407c053682b472975af031ff4
 Description: TitalcruiseOS base system miscellaneous files
  This package contains the basic filesystem hierarchy of a TitalcruiseOS system, and
  several important miscellaneous files, such as /etc/debian_version,
