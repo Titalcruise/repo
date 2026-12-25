@@ -2,19 +2,19 @@ Origin: TitalcruiseOS
 Label: TitalcruiseOS 5.4.1
 Suite: stable
 Codename: trixie
-Date: Fri, 25 Dec 2026 04:33:50 UTC
+Date: Fri, 25 Dec 2026 17:59:42 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio oficial de TitalcruiseOS 5
 MD5Sum:
- f0a0846eb905c755e60dadfa33df8507 19082 main/binary-amd64/Packages
- d7be2b7a48a573b49815d79e53d43666 6808 main/binary-amd64/Packages.gz
+ f0cde1e7959c4d3111502235eb36fe14 19082 main/binary-amd64/Packages
+ d98796162cefeb9842bf0e9b6dc6e75f 6806 main/binary-amd64/Packages.gz
  57e9db900ea53dfd98631367ffdd2b91 153 main/binary-amd64/Release
 SHA1:
- 4ae29e46592382beb62c2aa8d3170e4c0c558bab 19082 main/binary-amd64/Packages
- 8a20ed8adbe4efd19ee6fc8c58d00a0ff59bfdf3 6808 main/binary-amd64/Packages.gz
+ 31e801e45a1defbd7dd857345263cb463973975d 19082 main/binary-amd64/Packages
+ e7c20a6ac1e08473208fa155af66228913aae1c7 6806 main/binary-amd64/Packages.gz
  96435728a836dd70e0aa1d08d977172979d0b422 153 main/binary-amd64/Release
 SHA256:
- f7cca077ecc368be0c38ecf2724c6b24a739fe666ae068c24dd7f369c3bf2ae9 19082 main/binary-amd64/Packages
- cdb8ef9becab04ed13e8332876d9deb255acaa846f28ce6f22ace544906cdc68 6808 main/binary-amd64/Packages.gz
+ 41d6588fa50e77600c4c84b8a9528b01fb65bd9ba99e8e569d1b3294af05764f 19082 main/binary-amd64/Packages
+ 449ce6f76ed510716fde04c0aa878c8f2d1da2a49416f98ecb9a2ac975e64527 6806 main/binary-amd64/Packages.gz
  477fe63310af53865998bdbcbca39a623012f5a7235d6db1db4b885f61f09a8a 153 main/binary-amd64/Release

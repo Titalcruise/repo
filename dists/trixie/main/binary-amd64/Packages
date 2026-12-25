@@ -256,16 +256,16 @@ Description: TitalcruiseOS GNOME system-wide defaults
  GNOME Shell extensions and Dash to Panel configuration through dconf.
 
 Package: titalcruise-graphics
-Version: 1.2
+Version: 1.3
 Architecture: all
 Maintainer: Titalcruise E.A.
 Priority: optional
 Section: misc
-Filename: pool/main/t/titalcruise-graphics/titalcruise-graphics_1.2_all.deb
-Size: 47036792
-SHA256: 7cac808230968c1f767dfb397a06c2bbe5133a6304e1eeda89665cb6f378501c
-SHA1: 8a5d878053bcdede3662448faf77e65ed6f04110
-MD5sum: a469421dcaf4b44c6e10d308ef279d81
+Filename: pool/main/t/titalcruise-graphics/titalcruise-graphics_1.3_all.deb
+Size: 47039380
+SHA256: 1ca3fdec1402f8179e60e6aa8aa53916d6e61ad8f376cff6c6e9e914d9eabc89
+SHA1: fb4d6d4ba5e3a84df01ec1d49709d75ba8b62ef0
+MD5sum: 779a9e3d3ee76a434ee2b9bc43bae9c3
 Description: Recursos gráficos de TitalcruiseOS
  Recursos gráficos oficiales utilizados por TitalcruiseOS.
  Incluye el tema de iconos Hatter, el tema GruvTahoe-main
